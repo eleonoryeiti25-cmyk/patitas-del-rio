@@ -1,3 +1,8 @@
-git remote add origin https://github.com/eleonoryeiti25-cmyk/patitas-del-rio.git
+node_modules/
+.env
+git init
+git add .
+git commit -m "Primera versión de Patitas del Río"
 git branch -M main
+git remote add origin https://github.com/TU_USUARIO/patitas-del-rio.git
 git push -u origin main
