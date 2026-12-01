@@ -1,0 +1,3 @@
+git remote add origin https://github.com/eleonoryeiti25-cmyk/patitas-del-rio.git
+git branch -M main
+git push -u origin main
